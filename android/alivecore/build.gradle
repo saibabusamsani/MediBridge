@@ -1,0 +1,2 @@
+configurations.maybeCreate("default")
+artifacts.add("default", file('AliveCorKitLite-coreRelease-1.5.1.aar'))

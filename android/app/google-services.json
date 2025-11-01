@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "192888782552",
+    "project_id": "react-native-apps-fd56d",
+    "storage_bucket": "react-native-apps-fd56d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:192888782552:android:cffb3dc32adefbf213e1ad",
+        "android_client_info": {
+          "package_name": "com.lwc.reach"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6zGji3WsUh7HAkXQUOAyzxEddN-I0PYQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:192888782552:android:cbf67553dc34455e13e1ad",
+        "android_client_info": {
+          "package_name": "com.prototype"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6zGji3WsUh7HAkXQUOAyzxEddN-I0PYQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
